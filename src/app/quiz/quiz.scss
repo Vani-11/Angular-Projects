@@ -1,0 +1,153 @@
+.start-screen {
+  text-align: center;
+  margin-top: 120px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 50px;
+  width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.start-screen h1 {
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.start-screen p {
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+
+.start-btn {
+  padding: 14px 40px;
+  border: none;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #3a0d0d;
+
+ 
+  background: linear-gradient(135deg, #fd5e53, #ff8a5b);
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.start-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(253, 94, 83, 0.6);
+}
+
+
+.quiz-container {
+  background: rgba(255, 255, 255, 0.08);
+  width: 600px;
+  margin: 70px auto;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+
+.timer {
+  font-weight: bold;
+  color: #f9c74f; 
+}
+
+.timer.danger {
+  color: #fd5e53;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+
+.options {
+  list-style: none;
+  padding: 0;
+}
+
+.options li {
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.options li:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+
+.options li.selected {
+  background: linear-gradient(135deg, #fd5e53, #ff8a5b);
+  color: #2d0b0b;
+  font-weight: 600;
+}
+
+
+.next-btn {
+  margin-top: 25px;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 40px;
+
+  
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+ 
+  background: linear-gradient(135deg, #f9844a, #f9c74f);
+  color: #3a1f00;
+}
+
+.next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+.start-screen,
+.quiz-container,
+.result-container {
+  animation: floatUp 0.6s ease;
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+

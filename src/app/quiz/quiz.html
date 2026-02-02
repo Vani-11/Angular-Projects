@@ -1,0 +1,59 @@
+
+<div class="start-screen" *ngIf="!quizStarted && !isQuizCompleted">
+  <h1>AdTech Knowledge Quiz</h1>
+  <p>Test your understanding of digital advertising concepts</p>
+
+  <button class="start-btn" (click)="startQuiz()">
+    Start Quiz
+  </button>
+</div>
+
+
+<div class="quiz-container" *ngIf="quizStarted && !isQuizCompleted">
+
+
+  <div class="top-bar">
+    <span class="question-count">
+      Question {{ currentQuestionIndex + 1 }} / {{ questions.length }}
+    </span>
+
+    <span class="timer" [class.danger]="isTimeLow">
+       {{ formattedTime }}
+    </span>
+  </div>
+
+
+  <p class="question">
+    {{ questions[currentQuestionIndex]?.question }}
+  </p>
+
+
+  <ul class="options">
+    <li
+      *ngFor="let option of questions[currentQuestionIndex]?.options; let i = index"
+      (click)="selectOption(i)"
+      [class.selected]="selectedOption === i"
+    >
+      {{ option }}
+    </li>
+  </ul>
+
+  
+  <button
+    class="next-btn"
+    (click)="nextQuestion()"
+    [disabled]="selectedOption === null"
+  >
+    Next
+  </button>
+
+</div>
+
+<app-result
+  *ngIf="isQuizCompleted"
+  [score]="score"
+  [totalQuestions]="questions.length"
+  (restart)="resetQuiz()">
+</app-result>
+
+

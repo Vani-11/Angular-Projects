@@ -1,0 +1,69 @@
+.result-container {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 45px;
+  width: 420px;
+  margin: 120px auto;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+}
+
+.result-container h2 {
+  margin-bottom: 15px;
+}
+
+.result-container h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+
+.result-container button {
+  margin-top: 25px;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 40px;
+  font-weight: 600;
+  cursor: pointer;
+
+
+  background: linear-gradient(135deg, #fd5e53, #ff8a5b);
+  color: #3a0d0d;
+}
+
+.performance-card {
+  margin: 25px 0;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.performance-card.excellent {
+
+  background: linear-gradient(135deg, #2ec4b6, #90dbf4);
+  color: #063a3a;
+}
+
+
+.performance-card.good {
+ 
+  background: linear-gradient(135deg, #f9c74f, #f9844a);
+  color: #3a1f00;
+}
+
+
+.performance-card.improve {
+
+  background: linear-gradient(135deg, #fd5e53, #f3722c);
+  color: #3a0d0d;
+}
+
+.performance-card h3 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+
+.performance-card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
